@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+python-dotenv
+requests
+pathlib
+os
+PIL
