@@ -2,4 +2,4 @@ pyTelegramBotAPI
 python-dotenv
 requests
 pathlib
-PIL
+Pillow
